@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql -u root discharge_app -e \"SELECT u.data as username, p.data as password FROM field_data_user u JOIN field_data_pass p ON u.pages_id = p.pages_id LIMIT 20;\")",
+      "Bash(mysql -u root discharge_app -e \"SHOW TABLES;\")",
+      "Bash(/c/laragon/bin/mysql/mysql8.0.30/bin/mysql.exe -u root discharge_app -e \"SHOW TABLES;\")",
+      "Read(//c/laragon/bin/mysql/**)",
+      "Bash(/c/laragon/bin/mysql/mysql-8.0.30-winx64/bin/mysql.exe *)",
+      "Bash(php *)",
+      "Bash(where php *)",
+      "Read(//c/laragon/**)",
+      "Bash(/c/laragon/bin/php/php-8.3.30-Win32-vs16-x64/php.exe site/migrations/seed_pa_user.php)",
+      "PowerShell(netstat *)",
+      "PowerShell(& \"C:\\\\laragon\\\\bin\\\\php\\\\php-8.3.30-Win32-vs16-x64\\\\php.exe\" \"C:\\\\laragon\\\\www\\\\discharge-app\\\\site\\\\migrations\\\\_gen_hash.php\")",
+      "Bash(cat)",
+      "Read(//tmp/**)",
+      "Bash(xargs grep *)",
+      "Bash(mysql -u root -e \"SELECT name, type FROM fields WHERE name LIKE '%chief%' OR name LIKE '%history%' OR name LIKE '%complaint%' OR name LIKE '%medication%' OR name LIKE '%drug%' OR name LIKE '%past_%';\" discharge_app)",
+      "Bash(mysql -u root -e \"SHOW DATABASES;\")",
+      "Bash(mysql *)",
+      "Bash(/c/laragon/bin/mysql/mysql-8.0.30-winx64/bin/mysql *)",
+      "Bash(\"/c/laragon/bin/mysql/mysql-8.0.30-winx64/bin/mysql\" -u root discharge_app -e \"DESCRIBE field_drug_history;\")",
+      "Bash(\"/c/laragon/bin/mysql/mysql-8.0.30-winx64/bin/mysql\" -u root discharge_app -e \"SELECT data FROM fields WHERE name='drug_history';\")",
+      "Bash(/c/laragon/bin/php/php-8.3.30-Win32-vs16-x64/php.exe *)",
+      "Bash(\"/c/laragon/bin/php/php-8.3.30-Win32-vs16-x64/php.exe\" -f \"C:/laragon/www/discharge-app/site/migrations/phase19_history_medications_fields.php\")",
+      "Bash(grep -v \"^$\")",
+      "PowerShell(& \"C:\\\\laragon\\\\bin\\\\mysql\\\\mysql-8.0.30-winx64\\\\bin\\\\mysql.exe\" -u root discharge_app -e \"SELECT module_name, is_mandatory, fields_config FROM admin_workflow_config;\")"
+    ]
+  }
+}
